@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Règles de confidentialité : application MKA Concept</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="./"><img src="logo.svg" alt="MKA Concept"></a><nav><a href="./">Accueil</a><a href="confidentialite.html" aria-current="page">Confidentialité</a><a href="conditions.html">Conditions</a></nav></header>
+<main>
+<h1>Règles de confidentialité</h1>
+<p class="mut">Application de gestion MKA Concept · Dernière mise à jour : 18 décembre 2026</p>
+
+<p>Ces règles décrivent comment l'application de bureau MKA Concept (« l'application ») utilise les données auxquelles elle accède, en particulier les données Gmail obtenues via les API Google. L'application est un outil interne de l'atelier MKA Concept, installé sur son propre ordinateur, et n'est pas proposée au public.</p>
+
+<h2>1. Données consultées</h2>
+<ul>
+<li><b>Données Gmail</b> de la boîte professionnelle de l'atelier, avec l'autorisation explicite de son titulaire : expéditeurs, destinataires, objets, dates, contenu des messages et libellés (lu / non lu).</li>
+<li><b>Données de gestion</b> saisies dans l'application : commandes, clients et leurs adresses e-mail, calendrier, stock de filament, achats et réglages.</li>
+</ul>
+
+<h2>2. Utilisation des données Gmail</h2>
+<p>L'application utilise l'accès Gmail (autorisation <code>gmail.modify</code>) uniquement pour :</p>
+<ul>
+<li>afficher les mails reçus et envoyés, et repérer les demandes de devis ;</li>
+<li>marquer un mail comme lu quand il est ouvert ;</li>
+<li>créer des brouillons et envoyer des réponses ou des relances, toujours à l'initiative de l'utilisateur ;</li>
+<li>placer un fil de discussion dans la corbeille, sur demande de l'utilisateur.</li>
+</ul>
+<p>Les données Gmail ne sont ni vendues, ni partagées, ni utilisées à des fins publicitaires, ni utilisées pour entraîner des modèles d'intelligence artificielle.</p>
+
+<h2>3. Stockage</h2>
+<p>Toutes les données restent sur l'ordinateur où l'application est installée. Les mails ne sont pas copiés sur un serveur : ils sont lus directement depuis Gmail à chaque affichage. Les jetons d'accès à Gmail sont chiffrés par le système Windows sur cet ordinateur. Aucun serveur n'est exploité par MKA Concept pour cette application.</p>
+
+<h2>4. Assistant facultatif</h2>
+<p>L'application peut, si l'utilisateur l'active avec sa propre clé, faire appel à l'API d'Anthropic (Claude) pour répondre à ses questions ou préparer une réponse à une demande de devis. Dans ce cas seulement, et uniquement à la demande de l'utilisateur, le contenu nécessaire (par exemple le mail concerné et les données de gestion) est transmis à Anthropic pour produire la réponse, conformément aux conditions commerciales d'Anthropic. Aucune autre donnée n'est transmise à un tiers.</p>
+
+<h2>5. Respect des règles Google</h2>
+<p>L'utilisation et le transfert vers toute autre application des informations reçues des API Google respectent les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services API Google</a>, y compris les exigences d'utilisation limitée (Limited Use).</p>
+
+<h2>6. Conservation et suppression</h2>
+<p>L'accès à Gmail peut être retiré à tout moment, depuis les réglages de l'application (« Déconnecter ») ou depuis la page <a href="https://myaccount.google.com/permissions">Applications tierces ayant accès à votre compte</a> de Google. La désinstallation de l'application et la suppression de son dossier de données effacent toutes les données stockées sur l'ordinateur.</p>
+
+<h2>7. Contact</h2>
+<p>Pour toute question sur ces règles : <a href="mailto:contact.mkaconcept@gmail.com">contact.mkaconcept@gmail.com</a></p>
+</main>
+<footer>MKA Concept · <a href="mailto:contact.mkaconcept@gmail.com">contact.mkaconcept@gmail.com</a></footer>
+</body>
+</html>
